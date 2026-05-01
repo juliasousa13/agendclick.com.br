@@ -1,0 +1,270 @@
+.preview-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.export-action {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.preview-canvas-wrapper {
+  /* This wrapper handles the scaling so it fits on screen but exports at full size */
+  max-width: 100%;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-radius: 12px;
+}
+
+.preview-container {
+  background-color: var(--bg-color);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* Transform origin top left if we want to scale */
+  /* transform-origin: top left; */
+  /* transform: scale(0.6); */
+}
+
+/* Formats */
+.format-square {
+  width: 1080px;
+  height: 1080px;
+}
+
+.format-stories {
+  width: 1080px;
+  height: 1920px;
+}
+
+/* Header */
+.preview-header {
+  padding: 40px 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+}
+
+/* Decorative Icons styling */
+.decorative-icons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.decor-icon {
+  position: absolute;
+  color: white;
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+}
+
+.decor-icon.d1 {
+  top: 150px;
+  left: 30px;
+  font-size: 50px;
+  transform: rotate(-15deg);
+}
+
+.decor-icon.d2 {
+  top: 100px;
+  right: 150px;
+  font-size: 45px;
+  transform: rotate(15deg);
+}
+
+.decor-icon.d3 {
+  bottom: 250px;
+  right: 60px;
+  font-size: 55px;
+  transform: rotate(20deg);
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  padding-left: 20px;
+}
+
+.main-logo {
+  height: 90px;
+  object-fit: contain;
+}
+
+.main-title {
+  color: var(--text-color);
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+/* Grid */
+.preview-grid {
+  display: flex;
+  flex: 1;
+  padding: 0 40px;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.day-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.day-header {
+  background-color: transparent;
+  color: var(--text-color);
+  text-align: center;
+  padding: 5px 0 10px 0;
+  font-weight: 800;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.day-name {
+  text-transform: capitalize;
+}
+
+.day-date {
+  /* You can add specific styling to the date if needed */
+}
+
+.day-cards {
+  flex: 1;
+  background-color: var(--col-color);
+  border-radius: 4px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.holiday-card {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.holiday-card span {
+  color: var(--text-color);
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.doc-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.doc-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+.doc-name {
+  color: var(--text-color);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.doc-specialty {
+  color: var(--text-color);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.proc-item {
+  color: var(--text-color);
+  font-size: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.proc-item .check {
+  font-weight: bold;
+}
+
+/* Footer */
+.preview-footer {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative; /* for absolute positioning of mascot */
+}
+
+.bottom-mascot {
+  position: absolute;
+  bottom: -10px;
+  left: 0px;
+  height: 380px;
+  z-index: 10;
+  filter: drop-shadow(0 5px 15px rgba(0,0,0,0.3));
+}
+
+.whatsapp-badge {
+  background-color: var(--col-color);
+  border-radius: 40px;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  z-index: 5;
+}
+
+.wpp-icon {
+  background-color: transparent; /* Changed from green since the image shows just the white outline/green inside or similar, let's keep it simple or match the image where it has a green circle with white logo */
+  background-color: #25D366; 
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+}
+
+.wpp-numbers {
+  color: var(--text-color);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+/* Scaling logic for the preview so it fits on normal screens without horizontal scrolling */
+@media (max-width: 1600px) {
+  .preview-canvas-wrapper {
+    zoom: 0.6;
+  }
+}
+
+@media (max-width: 1200px) {
+  .preview-canvas-wrapper {
+    zoom: 0.45;
+  }
+}

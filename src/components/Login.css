@@ -1,0 +1,135 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-main, #f1f5f9);
+  font-family: 'Inter', sans-serif;
+  position: relative;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  background: var(--bg-panel, white);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.login-card {
+  background: var(--bg-panel, white);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-logo img {
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.login-card h2 {
+  color: var(--text-dark, #1e293b);
+  margin-bottom: 8px;
+}
+
+.login-card p {
+  color: var(--text-light, #64748b);
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.login-error {
+  background-color: #fee2e2;
+  color: #ef4444;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark, #334155);
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  background: var(--input-bg, white);
+  color: var(--text-dark, #1e293b);
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #0c8bb3;
+}
+
+.login-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #0c8bb3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-btn:hover {
+  background-color: #096b8a;
+}
+
+.login-btn:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: transparent;
+  color: #0c8bb3;
+  border: 1px solid #0c8bb3;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.signup-btn:hover {
+  background-color: #f0f9ff;
+}
+
+.signup-btn:disabled {
+  border-color: #94a3b8;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
